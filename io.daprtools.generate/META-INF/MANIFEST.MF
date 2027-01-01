@@ -10,17 +10,17 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.emf.ecore.xmi,
  org.eclipse.ocl,
  org.eclipse.ocl.ecore,
- org.eclipse.acceleo.common;bundle-version="3.3.0",
- org.eclipse.acceleo.model;bundle-version="3.3.0",
- org.eclipse.acceleo.profiler;bundle-version="3.3.0",
- org.eclipse.acceleo.engine;bundle-version="3.3.0",
+ org.eclipse.acceleo.common,
+ org.eclipse.acceleo.model,
+ org.eclipse.acceleo.profiler,
+ org.eclipse.acceleo.engine,
  com.google.guava,
  daprdesigner;bundle-version="0.1.0",
  daprdesigner.edit;bundle-version="1.0.0",
  daprdesigner.editor;bundle-version="1.0.0",
  io.dapr.daprdesigner.design;bundle-version="1.0.0",
  org.eclipse.acceleo.parser;bundle-version="3.7.14"
-Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-RequiredExecutionEnvironment: JavaSE-21
 Bundle-ActivationPolicy: lazy
 Eclipse-LazyStart: true
 Export-Package: io.daprtools.generate

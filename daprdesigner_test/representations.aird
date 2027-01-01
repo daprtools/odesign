@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:daprdesigner="http://dapr.io/daprtools/daprdesigner" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
-  <viewpoint:DAnalysis uid="_cXleYNZNEe-uRIHsZfhAOA" selectedViews="_nNw9wNZNEe-uRIHsZfhAOA" version="15.4.1.202403191723">
+  <viewpoint:DAnalysis uid="_cXleYNZNEe-uRIHsZfhAOA" selectedViews="_nNw9wNZNEe-uRIHsZfhAOA" version="15.4.16.202610070916">
     <semanticResources>Test.daprdesigner</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_nNw9wNZNEe-uRIHsZfhAOA">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_olvdUNZNEe-uRIHsZfhAOA" name="TestArchitecture" repPath="#_olu2QNZNEe-uRIHsZfhAOA" changeId="1742802909833">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_olvdUNZNEe-uRIHsZfhAOA" name="TestArchitecture" repPath="#_olu2QNZNEe-uRIHsZfhAOA" changeId="1798783885728">
         <description xmi:type="description_1:DiagramDescription" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']"/>
         <target xmi:type="daprdesigner:DaprArchitecture" href="Test.daprdesigner#/"/>
       </ownedRepresentationDescriptors>
@@ -172,7 +172,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='BindingsNodeBlocks']"/>
         <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.5/@nodes.1"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_CcmHcPUXEe-R19_UMyJPnw" name="AccountApp" repPath="#_Cck5UPUXEe-R19_UMyJPnw" changeId="1743844990564">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_CcmHcPUXEe-R19_UMyJPnw" name="AccountApp" repPath="#_Cck5UPUXEe-R19_UMyJPnw" changeId="1767071547626">
         <description xmi:type="description_1:DiagramDescription" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']"/>
         <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.0"/>
       </ownedRepresentationDescriptors>
@@ -188,7 +188,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='ResiliencyNodeBlocks']"/>
         <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.8/@nodes.1"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_P0kgwPZtEe-UXvWWnAe6pw" name="app1" repPath="#_P0irkPZtEe-UXvWWnAe6pw" changeId="1742636739269">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_P0kgwPZtEe-UXvWWnAe6pw" name="app1" repPath="#_P0irkPZtEe-UXvWWnAe6pw" changeId="1767071684285">
         <description xmi:type="description_1:DiagramDescription" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']"/>
         <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3"/>
       </ownedRepresentationDescriptors>
@@ -228,7 +228,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='ActorNodeBlocks']"/>
         <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1/@nodes.1"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_srdLgPtaEe-kuc2oXa93ow" name="AppsAndComponents" repPath="#_srbWUPtaEe-kuc2oXa93ow" changeId="1742726156052">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_srdLgPtaEe-kuc2oXa93ow" name="AppsAndComponents" repPath="#_srbWUPtaEe-kuc2oXa93ow" changeId="1798784073102">
         <description xmi:type="description_1:DiagramDescription" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']"/>
         <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0"/>
       </ownedRepresentationDescriptors>
@@ -845,7 +845,7 @@
     <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_CL9j4PTqEe-yOshj9qZ9Sg" name="development" width="150" height="100">
       <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0"/>
       <semanticElements xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_TvE6sAiFEfCjdc5w4yIKeA">
+      <decorations xmi:type="viewpoint:Decoration" uid="_LMc6YAWqEfKAoc2uScClMA">
         <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Blockdecoration%20']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_cLDXIgaFEfCW2-BGjPGBbA" labelSize="25" iconPath="/io.dapr.daprdesigner.design/icons/png/64/containers/Environment.png" description="_cLDXIAaFEfCW2-BGjPGBbA" borderSize="1" borderSizeComputationExpression="1">
@@ -879,7 +879,7 @@
       <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_pnWJIPTqEe-yOshj9qZ9Sg" name="apps" width="30" height="15">
         <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0"/>
         <semanticElements xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0"/>
-        <decorations xmi:type="viewpoint:Decoration" uid="_TvJzMAiFEfCjdc5w4yIKeA">
+        <decorations xmi:type="viewpoint:Decoration" uid="_LMhy4AWqEfKAoc2uScClMA">
           <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Blockdecoration%20']"/>
         </decorations>
         <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_TETIEfTsEe-yOshj9qZ9Sg" labelSize="20" iconPath="/io.dapr.daprdesigner.design/icons/png/64/containers/Microservices.png" labelColor="39,76,114" description="_TEShAPTsEe-yOshj9qZ9Sg" borderSize="1" borderSizeComputationExpression="1" backgroundColor="194,239,255" foregroundColor="255,255,255">
@@ -889,7 +889,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_tcVdsPTqEe-yOshj9qZ9Sg" name="account" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.0"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.0"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TvoUUAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LM_s8AWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_yaBlogaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -901,7 +901,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_vt4CgPTqEe-yOshj9qZ9Sg" name="orders" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.1"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.1"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TvqwkAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNCJMAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_zmD68QaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -913,7 +913,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_13E1YPTqEe-yOshj9qZ9Sg" name="cart" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.2"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.2"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TvslwAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNFzkAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_0Qf_EQaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -925,7 +925,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_LDD5kPZtEe-UXvWWnAe6pw" name="app_1" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_Tvua8AiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNHowAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_051P8QaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -937,7 +937,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_LxMx8PZtEe-UXvWWnAe6pw" name="app_2" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.4"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.4"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TvwQIAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNJd8AWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_1gGlwgaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -949,7 +949,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_MehK8PZtEe-UXvWWnAe6pw" name="app_3" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.5"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.5"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TvysYAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNLTIAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_2JqgIwaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -961,7 +961,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_M3VTkPZtEe-UXvWWnAe6pw" name="app_4" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.6"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.6"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_Tv1IoAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNNIUAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_3JPt0waDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -973,7 +973,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_NZBEUPZtEe-UXvWWnAe6pw" name="app_5" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.7"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.7"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_Tv290AiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNO9gAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_3rrsgwaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -985,7 +985,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_N922wPZtEe-UXvWWnAe6pw" name="app_6" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.8"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.8"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_Tv4zAAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNQysAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_4Sd_sgaDEfCW2-BGjPGBbA" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_yaBloAaDEfCW2-BGjPGBbA" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/App2.png">
@@ -998,7 +998,7 @@
       <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_46SuwPTqEe-yOshj9qZ9Sg" name="actors" width="30" height="15">
         <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1"/>
         <semanticElements xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1"/>
-        <decorations xmi:type="viewpoint:Decoration" uid="_TvMPcAiFEfCjdc5w4yIKeA">
+        <decorations xmi:type="viewpoint:Decoration" uid="_LMjoEQWqEfKAoc2uScClMA">
           <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Blockdecoration%20']"/>
         </decorations>
         <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_TETvI_TsEe-yOshj9qZ9Sg" labelSize="20" iconPath="/io.dapr.daprdesigner.design/icons/png/64/containers/Actor.png" labelColor="39,76,114" description="_TETvIfTsEe-yOshj9qZ9Sg" borderSize="1" borderSizeComputationExpression="1" backgroundColor="194,239,255" foregroundColor="255,255,255">
@@ -1008,7 +1008,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_aPDUAPTrEe-yOshj9qZ9Sg" name="payments" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1/@nodes.0"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1/@nodes.0"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_Tv7PQAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNTO8AWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_aPD7EfTrEe-yOshj9qZ9Sg" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_aPD7EPTrEe-yOshj9qZ9Sg" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/Actor.png">
@@ -1020,7 +1020,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_e2ziQPTrEe-yOshj9qZ9Sg" name="user_events" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1/@nodes.1"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1/@nodes.1"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_Tv9rgAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNVEIAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_e20wYPTrEe-yOshj9qZ9Sg" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_aPD7EPTrEe-yOshj9qZ9Sg" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/Actor.png">
@@ -1033,7 +1033,7 @@
       <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_XTycwPTrEe-yOshj9qZ9Sg" name="workflows" width="30" height="15">
         <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2"/>
         <semanticElements xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2"/>
-        <decorations xmi:type="viewpoint:Decoration" uid="_TvOrsAiFEfCjdc5w4yIKeA">
+        <decorations xmi:type="viewpoint:Decoration" uid="_LMmEUAWqEfKAoc2uScClMA">
           <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Blockdecoration%20']"/>
         </decorations>
         <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_TEUWNPTsEe-yOshj9qZ9Sg" labelSize="20" iconPath="/io.dapr.daprdesigner.design/icons/png/64/containers/Workflow.png" labelColor="39,76,114" description="_TEUWMvTsEe-yOshj9qZ9Sg" borderSize="1" borderSizeComputationExpression="1" backgroundColor="194,239,255" foregroundColor="255,255,255">
@@ -1043,7 +1043,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_iMP0EPTrEe-yOshj9qZ9Sg" name="fulfillment" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.0"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.0"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_Tv_gsAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNW5UAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_iMP0EvTrEe-yOshj9qZ9Sg" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_iMP0EfTrEe-yOshj9qZ9Sg" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/Workflow.png">
@@ -1055,7 +1055,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_lLJ1MPTrEe-yOshj9qZ9Sg" name="returns" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.1"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.1"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TwAu0QiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNYugAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_lLKcQPTrEe-yOshj9qZ9Sg" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_iMP0EfTrEe-yOshj9qZ9Sg" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/Workflow.png">
@@ -1172,7 +1172,7 @@
       <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_jF9N0PTsEe-yOshj9qZ9Sg" name="middleware" width="30" height="15">
         <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7"/>
         <semanticElements xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7"/>
-        <decorations xmi:type="viewpoint:Decoration" uid="_TvZDwAiFEfCjdc5w4yIKeA">
+        <decorations xmi:type="viewpoint:Decoration" uid="_LMxDcAWqEfKAoc2uScClMA">
           <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Blockdecoration%20']"/>
         </decorations>
         <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_jF904fTsEe-yOshj9qZ9Sg" labelSize="20" iconPath="/io.dapr.daprdesigner.design/icons/png/64/containers/Middleware.png" labelColor="39,76,114" description="_jF904PTsEe-yOshj9qZ9Sg" borderSize="1" borderSizeComputationExpression="1" backgroundColor="194,239,255" foregroundColor="255,255,255">
@@ -1182,7 +1182,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_-wF3YP5UEe-7PPM9PFJDng" name="middleware_1" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.0"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.0"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TwLG4AiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNjGkAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-wGecf5UEe-7PPM9PFJDng" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_-wGecP5UEe-7PPM9PFJDng" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/Middleware.png">
@@ -1194,7 +1194,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="__2hT8P5UEe-7PPM9PFJDng" name="middleware_2" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.1"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.1"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TwM8EAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNk7wAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="__2h7AP5UEe-7PPM9PFJDng" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_-wGecP5UEe-7PPM9PFJDng" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/Middleware.png">
@@ -1207,7 +1207,7 @@
       <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_jsELkPTsEe-yOshj9qZ9Sg" name="service_config" width="30" height="15">
         <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.8"/>
         <semanticElements xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.8"/>
-        <decorations xmi:type="viewpoint:Decoration" uid="_Tva48AiFEfCjdc5w4yIKeA">
+        <decorations xmi:type="viewpoint:Decoration" uid="_LMy4oAWqEfKAoc2uScClMA">
           <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Blockdecoration%20']"/>
         </decorations>
         <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_jsEyofTsEe-yOshj9qZ9Sg" labelSize="20" iconPath="/io.dapr.daprdesigner.design/icons/png/64/containers/ConfigurationGroup.png" labelColor="39,76,114" description="_jsEyoPTsEe-yOshj9qZ9Sg" borderSize="1" borderSizeComputationExpression="1" backgroundColor="194,239,255" foregroundColor="255,255,255">
@@ -1229,7 +1229,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_73E-EPTsEe-yOshj9qZ9Sg" name="resiliency" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.8/@nodes.1"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.8/@nodes.1"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TwQmcAiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNn_EAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_73E-EvTsEe-yOshj9qZ9Sg" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_73E-EfTsEe-yOshj9qZ9Sg" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/ResiliencyConfiguration.png">
@@ -1241,7 +1241,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_Ry74wP6uEe-7PPM9PFJDng" name="httpendpoint_3" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.8/@nodes.2"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.8/@nodes.2"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TwR0kQiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNpNMAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_Ry9G4P6uEe-7PPM9PFJDng" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_Ry8f0P6uEe-7PPM9PFJDng" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/HTTPEndPoint.png">
@@ -1254,7 +1254,7 @@
       <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_Ze_-8AblEfCKuP8N0fulRg" name="conversation_1" width="30" height="15">
         <target xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.9"/>
         <semanticElements xmi:type="daprdesigner:Block" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.9"/>
-        <decorations xmi:type="viewpoint:Decoration" uid="_TvdVMAiFEfCjdc5w4yIKeA">
+        <decorations xmi:type="viewpoint:Decoration" uid="_LM1U4AWqEfKAoc2uScClMA">
           <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Blockdecoration%20']"/>
         </decorations>
         <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_ZfB0IQblEfCKuP8N0fulRg" labelSize="20" iconPath="/io.dapr.daprdesigner.design/icons/png/64/containers/Conversation.png" labelColor="39,76,114" description="_ZfB0IAblEfCKuP8N0fulRg" borderSize="1" borderSizeComputationExpression="1" backgroundColor="194,239,255" foregroundColor="255,255,255">
@@ -1264,7 +1264,7 @@
         <ownedDiagramElements xmi:type="diagram:DNode" uid="_dZJD0AbmEfCKuP8N0fulRg" name="conversation_2" width="-1" height="-1" resizeKind="NSEW">
           <target xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.9/@nodes.0"/>
           <semanticElements xmi:type="daprdesigner:NodeBlocks" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.9/@nodes.0"/>
-          <decorations xmi:type="viewpoint:Decoration" uid="_TwTpwQiFEfCjdc5w4yIKeA">
+          <decorations xmi:type="viewpoint:Decoration" uid="_LNrCYAWqEfKAoc2uScClMA">
             <description xmi:type="description:SemanticBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='Architecture']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Nodedecoration%20']"/>
           </decorations>
           <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_dZKR8QbmEfCKuP8N0fulRg" labelSize="15" showIcon="false" labelAlignment="RIGHT" description="_dZKR8AbmEfCKuP8N0fulRg" workspacePath="/io.dapr.daprdesigner.design/icons/png/48/components/Conversation.png">
@@ -6487,7 +6487,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fIzPA_JrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fIzPBPJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO8_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fIzPBfJrEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fIz2EPJrEe-XOLLzUk7QUA" id="(1.0,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fIz2EfJrEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6504,7 +6503,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fIz2E_JrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fIz2FPJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO9PKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fIz2FfJrEe-XOLLzUk7QUA" points="[0, 0, -40, 93]$[10, 0, -30, 93]$[10, -93, -30, 0]$[40, -93, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI0dIPJrEe-XOLLzUk7QUA" id="(1.0,0.23333333333333428)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI0dIfJrEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6521,7 +6519,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fI0dI_JrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fI0dJPJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO9fKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fI0dJfJrEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI1ENPJrEe-XOLLzUk7QUA" id="(1.0,0.8333333333333334)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI1ENfJrEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6538,7 +6535,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fI1EN_JrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fI1EOPJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO9vKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fI1EOfJrEe-XOLLzUk7QUA" points="[0, 0, -40, 31]$[30, 0, -10, 31]$[30, -31, -10, 0]$[40, -31, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI1rRvJrEe-XOLLzUk7QUA" id="(1.0,0.6333333333333329)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI1rR_JrEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6555,7 +6551,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fI2SUfJrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fI2SUvJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO9_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fI2SU_JrEe-XOLLzUk7QUA" points="[0, 0, -40, 62]$[20, 0, -20, 62]$[20, -62, -20, 0]$[40, -62, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI25YPJrEe-XOLLzUk7QUA" id="(1.0,0.43333333333333474)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI25YfJrEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6572,7 +6567,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fI25Y_JrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fI25ZPJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO-PKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fI25ZfJrEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI3gcPJrEe-XOLLzUk7QUA" id="(1.0,0.5333333333333338)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI3gcfJrEe-XOLLzUk7QUA" id="(0.0,0.5500000000000007)"/>
@@ -6589,7 +6583,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fI4HgfJrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fI4HgvJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO-fKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fI4Hg_JrEe-XOLLzUk7QUA" points="[0, 0, -20, 0]$[20, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI58sPJrEe-XOLLzUk7QUA" id="(1.0,0.5500000000000007)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI58sfJrEe-XOLLzUk7QUA" id="(0.0,0.5500000000000007)"/>
@@ -6606,7 +6599,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fI58s_JrEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fI58tPJrEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO-vKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fI58tfJrEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI6jxvJrEe-XOLLzUk7QUA" id="(1.0,0.5333333333333338)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fI6jx_JrEe-XOLLzUk7QUA" id="(0.0,0.5500000000000007)"/>
@@ -6623,7 +6615,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsOmUfJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsOmUvJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPBPKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsOmU_JxEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsOmWvJxEe-XOLLzUk7QUA" id="(1.0,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsOmW_JxEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6640,7 +6631,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsPNYfJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsPNYvJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPBfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsPNY_JxEe-XOLLzUk7QUA" points="[0, 0, -40, 93]$[10, 0, -30, 93]$[10, -93, -30, 0]$[40, -93, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsPNavJxEe-XOLLzUk7QUA" id="(1.0,0.23333333333333428)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsPNa_JxEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6657,7 +6647,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsPNbfJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsPNbvJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPBvKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsPNb_JxEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsP0dvJxEe-XOLLzUk7QUA" id="(1.0,0.8333333333333334)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsP0d_JxEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6674,7 +6663,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsP0efJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsP0evJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPB_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsP0e_JxEe-XOLLzUk7QUA" points="[0, 0, -40, 31]$[30, 0, -10, 31]$[30, -31, -10, 0]$[40, -31, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsQbhvJxEe-XOLLzUk7QUA" id="(1.0,0.6333333333333329)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsQbh_JxEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6691,7 +6679,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsQbifJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsQbivJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPCPKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsQbi_JxEe-XOLLzUk7QUA" points="[0, 0, -40, 62]$[20, 0, -20, 62]$[20, -62, -20, 0]$[40, -62, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsRClvJxEe-XOLLzUk7QUA" id="(1.0,0.43333333333333474)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsRCl_JxEe-XOLLzUk7QUA" id="(0.0,0.5)"/>
@@ -6708,7 +6695,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsRCmfJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsRCmvJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPCfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsRCm_JxEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsRppvJxEe-XOLLzUk7QUA" id="(1.0,0.5333333333333338)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsRpp_JxEe-XOLLzUk7QUA" id="(0.0,0.5500000000000007)"/>
@@ -6725,7 +6711,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsRpqfJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsRpqvJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2APKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsRpq_JxEe-XOLLzUk7QUA" points="[0, 0, -20, 0]$[20, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsSQtvJxEe-XOLLzUk7QUA" id="(1.0,0.5500000000000007)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsSQt_JxEe-XOLLzUk7QUA" id="(0.0,0.5500000000000007)"/>
@@ -6742,7 +6727,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_hsSQufJxEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_hsSQuvJxEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2AfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hsSQu_JxEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsS3xPJxEe-XOLLzUk7QUA" id="(1.0,0.5333333333333338)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hsS3xfJxEe-XOLLzUk7QUA" id="(0.0,0.5500000000000007)"/>
@@ -6759,7 +6743,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V00VofKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V00VovKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXan4fKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V00Vo_KAEe-XOLLzUk7QUA" points="[16, -3, -102, 253]$[46, -7, -72, 249]$[46, -256, -72, 0]$[106, -256, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V008sPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V008sfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6776,7 +6759,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V008s_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V008tPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXan4vKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V008tfKAEe-XOLLzUk7QUA" points="[16, 0, -102, 120]$[76, 3, -42, 123]$[76, -120, -42, 0]$[106, -120, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V01jwPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V01jwfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6793,7 +6775,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V01jw_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V01jxPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXan4_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V01jxfKAEe-XOLLzUk7QUA" points="[16, -2, -102, 210]$[56, -4, -62, 208]$[56, -212, -62, 0]$[106, -212, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V01jzPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V01jzfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6810,7 +6791,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V01jz_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V01j0PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXan5PKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V01j0fKAEe-XOLLzUk7QUA" points="[16, 0, -102, 164]$[66, 0, -52, 164]$[66, -164, -52, 0]$[106, -164, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V02K1PKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V02K1fKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6827,7 +6807,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V02K1_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V02K2PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXan5fKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V02K2fKAEe-XOLLzUk7QUA" points="[16, 1, -102, 77]$[86, 6, -32, 82]$[86, -76, -32, 0]$[106, -76, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V02x4PKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V02x4fKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6844,7 +6823,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V02x4_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V02x5PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO8PKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V02x5fKAEe-XOLLzUk7QUA" points="[16, 1, -102, -11]$[106, 10, -12, -2]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V02x7PKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V02x7fKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6861,7 +6839,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V02x7_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V02x8PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO8fKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V02x8fKAEe-XOLLzUk7QUA" points="[16, 1, -102, 33]$[96, 9, -22, 41]$[96, -32, -22, 0]$[106, -32, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V03Y9PKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V03Y9fKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6878,7 +6855,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V03Y9_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V03Y-PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO8vKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V03Y-fKAEe-XOLLzUk7QUA" points="[16, -5, -102, 295]$[36, -10, -82, 290]$[36, -300, -82, 0]$[106, -300, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V03ZAPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V03ZAfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6895,7 +6871,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V04AAPKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V04AAfKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXan4PKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V04AAvKAEe-XOLLzUk7QUA" points="[16, -8, -102, 336]$[26, -13, -92, 331]$[26, -344, -92, 0]$[106, -344, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V04ACfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V04ACvKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6912,7 +6887,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V04ADPKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V04ADfKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO_PKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V04ADvKAEe-XOLLzUk7QUA" points="[16, -3, -102, 253]$[46, -7, -72, 249]$[46, -256, -72, 0]$[106, -256, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V04nFPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V04nFfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6929,7 +6903,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V04nF_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V04nGPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO_fKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V04nGfKAEe-XOLLzUk7QUA" points="[16, 0, -102, 120]$[76, 3, -42, 123]$[76, -120, -42, 0]$[106, -120, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V05OIPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V05OIfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6946,7 +6919,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V05OI_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V05OJPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO_vKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V05OJfKAEe-XOLLzUk7QUA" points="[16, -2, -102, 210]$[56, -4, -62, 208]$[56, -212, -62, 0]$[106, -212, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V05OLPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V05OLfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6963,7 +6935,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V051MfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V051MvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO__KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V051M_KAEe-XOLLzUk7QUA" points="[16, 0, -102, 164]$[66, 0, -52, 164]$[66, -164, -52, 0]$[106, -164, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V051OvKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V051O_KAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6980,7 +6951,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V051PfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V051PvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPAPKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V051P_KAEe-XOLLzUk7QUA" points="[16, 1, -102, 77]$[86, 6, -32, 82]$[86, -76, -32, 0]$[106, -76, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V07DUPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V07DUfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -6997,7 +6967,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V07qYfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V07qYvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPAfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V07qY_KAEe-XOLLzUk7QUA" points="[16, 1, -102, -11]$[106, 10, -12, -2]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V08RdvKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V08Rd_KAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7014,7 +6983,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V084gfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V084gvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPAvKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V084g_KAEe-XOLLzUk7QUA" points="[16, 1, -102, 33]$[96, 9, -22, 41]$[96, -32, -22, 0]$[106, -32, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V09fkPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V09fkfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7031,7 +6999,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V09fk_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V09flPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbPA_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V09flfKAEe-XOLLzUk7QUA" points="[16, -5, -102, 295]$[36, -10, -82, 290]$[36, -300, -82, 0]$[106, -300, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V0-GoPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V0-GofKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7048,7 +7015,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_V0-Go_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_V0-GpPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXbO-_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_V0-GpfKAEe-XOLLzUk7QUA" points="[16, -8, -102, 336]$[26, -13, -92, 331]$[26, -344, -92, 0]$[106, -344, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V0-ttPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_V0-ttfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7065,7 +7031,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cgvsfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cgvsvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2A_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cgvs_KAEe-XOLLzUk7QUA" points="[16, -3, -102, 253]$[46, -6, -72, 250]$[46, -256, -72, 0]$[106, -256, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cgvuvKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cgvu_KAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7082,7 +7047,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cgvvfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cgvvvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2BPKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cgvv_KAEe-XOLLzUk7QUA" points="[16, 0, -102, 120]$[76, 4, -42, 124]$[76, -119, -42, 1]$[106, -120, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7chWxvKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7chWx_KAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7099,7 +7063,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7chWyfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7chWyvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2BfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7chWy_KAEe-XOLLzUk7QUA" points="[16, -1, -102, 211]$[56, -3, -62, 209]$[56, -211, -62, 1]$[106, -212, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ch90vKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ch90_KAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7116,7 +7079,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7ch91fKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7ch91vKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2BvKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7ch91_KAEe-XOLLzUk7QUA" points="[16, 0, -102, 164]$[66, 1, -52, 165]$[66, -163, -52, 1]$[106, -164, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cik4PKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cik4fKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7133,7 +7095,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cik4_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cik5PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2B_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cik5fKAEe-XOLLzUk7QUA" points="[16, 1, -102, 77]$[86, 7, -32, 83]$[86, -75, -32, 1]$[106, -76, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cik7PKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cik7fKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7150,7 +7111,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cik7_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cik8PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2CPKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cik8fKAEe-XOLLzUk7QUA" points="[16, 1, -102, -11]$[106, 10, -12, -2]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cjL9PKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cjL9fKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7167,7 +7127,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cjL9_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cjL-PKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2CfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cjL-fKAEe-XOLLzUk7QUA" points="[16, 1, -102, 33]$[96, 10, -22, 42]$[96, -31, -22, 1]$[106, -32, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cjzAPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cjzAfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7184,7 +7143,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cjzA_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cjzBPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2CvKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cjzBfKAEe-XOLLzUk7QUA" points="[16, -4, -102, 296]$[36, -9, -82, 291]$[36, -300, -82, 0]$[106, -300, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cjzDPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cjzDfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7201,7 +7159,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cjzD_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cjzEPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2AvKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cjzEfKAEe-XOLLzUk7QUA" points="[16, -8, -102, 336]$[26, -13, -92, 331]$[26, -344, -92, 0]$[106, -344, -12, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ckaFPKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ckaFfKAEe-XOLLzUk7QUA" id="(0.5,0.5)"/>
@@ -7218,7 +7175,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7ckaF_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7ckaGPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2C_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7ckaGfKAEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7clBIvKAEe-XOLLzUk7QUA" id="(1.0,0.5333333333333314)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7clBI_KAEe-XOLLzUk7QUA" id="(0.0,0.5499999999999972)"/>
@@ -7235,7 +7191,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7clBJfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7clBJvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2DPKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7clBJ_KAEe-XOLLzUk7QUA" points="[0, 0, -40, 93]$[10, 0, -30, 93]$[10, -93, -30, 0]$[40, -93, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7clBLvKAEe-XOLLzUk7QUA" id="(1.0,0.2666666666666657)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7clBL_KAEe-XOLLzUk7QUA" id="(0.0,0.5499999999999972)"/>
@@ -7252,7 +7207,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cloMfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cloMvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2DfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cloM_KAEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cloOvKAEe-XOLLzUk7QUA" id="(1.0,0.8666666666666648)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cloO_KAEe-XOLLzUk7QUA" id="(0.0,0.5499999999999972)"/>
@@ -7269,7 +7223,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cloPfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cloPvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2DvKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cloP_KAEe-XOLLzUk7QUA" points="[0, 0, -40, 31]$[30, 0, -10, 31]$[30, -31, -10, 0]$[40, -31, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cmPQPKAEe-XOLLzUk7QUA" id="(1.0,0.6666666666666666)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cmPQfKAEe-XOLLzUk7QUA" id="(0.0,0.5499999999999972)"/>
@@ -7286,7 +7239,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cmPQ_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cmPRPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2D_KBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cmPRfKAEe-XOLLzUk7QUA" points="[0, 0, -40, 62]$[20, 0, -20, 62]$[20, -62, -20, 0]$[40, -62, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cmPTPKAEe-XOLLzUk7QUA" id="(1.0,0.46666666666666856)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cmPTfKAEe-XOLLzUk7QUA" id="(0.0,0.5499999999999972)"/>
@@ -7303,7 +7255,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cmPT_KAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cmPUPKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2EPKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cmPUfKAEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cm2UvKAEe-XOLLzUk7QUA" id="(1.0,0.5666666666666629)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cm2U_KAEe-XOLLzUk7QUA" id="(0.0,0.5999999999999943)"/>
@@ -7320,7 +7271,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cm2VfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cm2VvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2EfKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cm2V_KAEe-XOLLzUk7QUA" points="[0, 0, -20, 0]$[20, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cm2XvKAEe-XOLLzUk7QUA" id="(1.0,0.5999999999999943)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cm2X_KAEe-XOLLzUk7QUA" id="(0.0,0.5999999999999943)"/>
@@ -7337,7 +7287,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_7cm2YfKAEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_7cm2YvKAEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="2"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_BXb2EvKBEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7cm2Y_KAEe-XOLLzUk7QUA" points="[0, 0, -40, 0]$[40, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cndZvKAEe-XOLLzUk7QUA" id="(1.0,0.5666666666666629)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7cndZ_KAEe-XOLLzUk7QUA" id="(0.0,0.5999999999999943)"/>
@@ -12836,7 +12785,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Y2suQfKsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Y2suQvKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_dRcbRPKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y2suQ_KsEe-XOLLzUk7QUA" points="[0, 0, -84, 60]$[84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2suSvKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2suS_KsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12853,7 +12801,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Y2suTfKsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Y2suTvKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_dRcbQfKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y2suT_KsEe-XOLLzUk7QUA" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2tVUPKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2tVUfKsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12870,7 +12817,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Y2tVU_KsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Y2tVVPKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_dRcbQPKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y2tVVfKsEe-XOLLzUk7QUA" points="[0, 0, 252, 60]$[-252, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2tVXPKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2tVXfKsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12887,7 +12833,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Y2tVX_KsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Y2tVYPKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_dRcbQ_KsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y2tVYfKsEe-XOLLzUk7QUA" points="[0, 0, -336, 60]$[336, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2tVaPKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2tVafKsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12904,7 +12849,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Y2tVa_KsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Y2tVbPKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_dRcbRfKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y2tVbfKsEe-XOLLzUk7QUA" points="[0, 0, -168, 60]$[168, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2t8ZPKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2t8ZfKsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12921,7 +12865,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Y2t8Z_KsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Y2t8aPKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_dRcbQvKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y2t8afKsEe-XOLLzUk7QUA" points="[0, 0, 168, 60]$[-168, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2t8cPKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2t8cfKsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12938,7 +12881,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Y2t8c_KsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Y2t8dPKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_dRdCUPKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y2t8dfKsEe-XOLLzUk7QUA" points="[0, 0, 84, 60]$[-84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2t8fPKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y2t8ffKsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12955,7 +12897,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_oqohEfKsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_oqohEvKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_qz9lEPKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_oqohE_KsEe-XOLLzUk7QUA" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oqohGvKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oqohG_KsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12972,7 +12913,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_qaulsfKsEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_qaulsvKsEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_qz9lEfKsEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_qauls_KsEe-XOLLzUk7QUA" points="[0, 0, -84, 60]$[84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qauluvKsEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qaulu_KsEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -12989,7 +12929,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_aA35AfLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_aA35AvLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_co2A0PLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aA35A_LFEe-XOLLzUk7QUA" points="[0, 0, -168, 60]$[168, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aA35CvLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aA35C_LFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13006,7 +12945,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_bKArUfLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_bKArUvLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_co2A0vLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_bKArU_LFEe-XOLLzUk7QUA" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bKBSYPLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bKBSYfLFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13023,7 +12961,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_cDIEofLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_cDIEovLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_co2A0fLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cDIEo_LFEe-XOLLzUk7QUA" points="[0, 0, -84, 60]$[84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cDIrsPLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cDIrsfLFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13040,7 +12977,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_khjpgfLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_khjpgvLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_qX9cMPLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_khjpg_LFEe-XOLLzUk7QUA" points="[0, 0, 84, 60]$[-84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_khkQlvLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_khkQl_LFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13057,7 +12993,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_n9ou0_LFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_n9ou1PLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_qX9cM_LFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_n9ou1fLFEe-XOLLzUk7QUA" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_n9pV4PLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_n9pV4fLFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13074,7 +13009,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_osh1IfLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_osh1IvLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_qX9cMvLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_osh1I_LFEe-XOLLzUk7QUA" points="[0, 0, -84, 60]$[84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_osicMPLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_osicMfLFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13091,7 +13025,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_pqFCifLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_pqFCivLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_qX9cMfLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pqFCi_LFEe-XOLLzUk7QUA" points="[0, 0, 84, 60]$[-84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pqFplvLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pqFpl_LFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13108,7 +13041,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_t_YO0fLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_t_YO0vLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_we0FsPLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t_YO0_LFEe-XOLLzUk7QUA" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t_YO2vLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t_YO2_LFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13125,7 +13057,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_u2660fLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_u2660vLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_we0FsfLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_u2660_LFEe-XOLLzUk7QUA" points="[0, 0, -84, 60]$[84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_u27h4PLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_u27h4fLFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -13142,7 +13073,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_vzVfxfLFEe-XOLLzUk7QUA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_vzVfxvLFEe-XOLLzUk7QUA" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_we0FsvLFEe-XOLLzUk7QUA" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_vzVfx_LFEe-XOLLzUk7QUA" points="[0, 0, 84, 60]$[-84, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vzWG1vLFEe-XOLLzUk7QUA" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vzWG1_LFEe-XOLLzUk7QUA" id="(0.5,1.0)"/>
@@ -14537,7 +14467,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_aTOTIPQLEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_aTOTIfQLEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_PLbig_QPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aTOTIvQLEe-ZHowiuvdLFw" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTR9gPQLEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTR9gfQLEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14554,7 +14483,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_aTSkkfQLEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_aTSkkvQLEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_PLbigPQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aTSkk_QLEe-ZHowiuvdLFw" points="[0, 0, 324, 60]$[-324, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTTLoPQLEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTTLofQLEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14571,7 +14499,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_aTTys_QLEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_aTTytPQLEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_PLbigvQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aTTytfQLEe-ZHowiuvdLFw" points="[0, 0, -216, 60]$[216, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTUZwPQLEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTUZwfQLEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14588,7 +14515,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_aTUZw_QLEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_aTUZxPQLEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_PLbihPQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aTUZxfQLEe-ZHowiuvdLFw" points="[0, 0, -324, 60]$[324, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTUZzPQLEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTVA0PQLEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14605,7 +14531,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_aTVA0vQLEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_aTVA0_QLEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_PLbigfQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aTVA1PQLEe-ZHowiuvdLFw" points="[0, 0, 108, 60]$[-108, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTVn4PQLEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTVn4fQLEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14622,7 +14547,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_aTVn4_QLEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_aTVn5PQLEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_PLbihfQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aTVn5fQLEe-ZHowiuvdLFw" points="[0, 0, -216, 60]$[216, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTWO8PQLEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aTWO8fQLEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14639,7 +14563,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_eHBYEfQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_eHBYEvQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_wGAGIPQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eHBYE_QPEe-ZHowiuvdLFw" points="[0, 0, 216, 60]$[-216, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eHB_JvQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eHB_J_QPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14656,7 +14579,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_u1KJUfQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_u1KJUvQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_wGAGIfQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_u1KJU_QPEe-ZHowiuvdLFw" points="[0, 0, -108, 60]$[108, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_u1KwYvQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_u1KwY_QPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14673,7 +14595,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_yh5g0fQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_yh5g0vQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_0MNGgfQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_yh5g0_QPEe-ZHowiuvdLFw" points="[0, 0, -216, 60]$[216, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yh6H4PQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yh6H4fQPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14690,7 +14611,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_zhFF4fQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_zhFF4vQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_0MNGgPQPEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_zhFF4_QPEe-ZHowiuvdLFw" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zhFs9vQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zhFs9_QPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14707,7 +14627,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_-JhEMfQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_-JhEMvQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5ufQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-JhEM_QPEe-ZHowiuvdLFw" points="[0, 0, -108, 60]$[108, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-JhrRvQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-JhrR_QPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14724,7 +14643,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_-wj2EfQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_-wj2EvQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5sPQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-wj2E_QPEe-ZHowiuvdLFw" points="[0, 0, 108, 60]$[-108, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-wkdIvQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-wkdI_QPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14741,7 +14659,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="__UV4kfQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="__UV4kvQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5t_QQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__UV4k_QPEe-ZHowiuvdLFw" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__UWfoPQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__UWfofQPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14758,7 +14675,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="__4z3kfQPEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="__4z3kvQPEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5uPQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__4z3k_QPEe-ZHowiuvdLFw" points="[0, 0, 216, 60]$[-216, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__40epvQPEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__40ep_QPEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14775,7 +14691,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_A8TU4fQQEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_A8TU4vQQEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5s_QQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_A8TU4_QQEe-ZHowiuvdLFw" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_A8UjAvQQEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_A8UjA_QQEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14792,7 +14707,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Bwi1QfQQEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Bwi1QvQQEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5tPQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Bwi1Q_QQEe-ZHowiuvdLFw" points="[0, 0, -108, 60]$[108, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwjcVvQQEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwjcV_QQEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14809,7 +14723,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_C8lKkfQQEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_C8lKkvQQEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5sfQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_C8lKk_QQEe-ZHowiuvdLFw" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_C8lxoPQQEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_C8lxofQQEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14826,7 +14739,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_D0MIAfQQEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_D0MIAvQQEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5svQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_D0MIA_QQEe-ZHowiuvdLFw" points="[0, 0, -108, 60]$[108, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_D0MvFPQQEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_D0MvFfQQEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14843,7 +14755,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Ej9_IfQQEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Ej9_IvQQEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5tfQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Ej9_I_QQEe-ZHowiuvdLFw" points="[0, 0, 108, 60]$[-108, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Ej9_KvQQEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Ej9_K_QQEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -14860,7 +14771,6 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_FQlNgfQQEe-ZHowiuvdLFw"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_FQlNgvQQEe-ZHowiuvdLFw" fontName="Ubuntu" fontHeight="12"/>
-          <styles xmi:type="notation:StringValueStyle" xmi:id="_F9n5tvQQEe-ZHowiuvdLFw" name="junctionPoints" stringValue="()"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FQlNg_QQEe-ZHowiuvdLFw" points="[0, 0, 0, 60]$[0, -60, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FQlNivQQEe-ZHowiuvdLFw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FQlNi_QQEe-ZHowiuvdLFw" id="(0.5,1.0)"/>
@@ -15845,7 +15755,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_BTrNsPZuEe-UXvWWnAe6pw" name="account_ac" incomingEdges="_EQXBQvZuEe-UXvWWnAe6pw" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:AppAccessControl" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.0/@nodes.1"/>
       <semanticElements xmi:type="daprdesigner:AppAccessControl" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.0/@nodes.1"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_l4IKYBH_EfCbx8xTG_2Vdw">
+      <decorations xmi:type="viewpoint:Decoration" uid="_IiE04OU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_BTrNsfZuEe-UXvWWnAe6pw" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/AppAccessControl.svg">
@@ -17610,7 +17520,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_QgP7APZtEe-UXvWWnAe6pw" name="app_1" outgoingEdges="_iFAOwva7Ee-UXvWWnAe6pw _6iHtcP3YEe-kIKnVyfHfxQ _xdnK-P4jEe-7PPM9PFJDng _9ogImv4lEe-7PPM9PFJDng _blGNRP4oEe-7PPM9PFJDng _903L0v40Ee-7PPM9PFJDng _aBOyiv5DEe-7PPM9PFJDng _zmEvvP5MEe-7PPM9PFJDng _vkLbLP9KEe-cB_PF8fODvQ" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYHIQcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1iuEOU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_QgQiEPZtEe-UXvWWnAe6pw" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/App2.svg">
@@ -17622,7 +17532,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_hoZyUva7Ee-UXvWWnAe6pw" name="app_1_ac" outgoingEdges="_syEHCfa-Ee-UXvWWnAe6pw _HgH19P3OEe-kIKnVyfHfxQ" incomingEdges="_iFAOwva7Ee-UXvWWnAe6pw" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:AppAccessControl" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.1"/>
       <semanticElements xmi:type="daprdesigner:AppAccessControl" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.1"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYuPwcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1mYcuU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_hoZyU_a7Ee-UXvWWnAe6pw" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/AppAccessControl.svg">
@@ -17642,7 +17552,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_sKIkUPa-Ee-UXvWWnAe6pw" name="ap_1" outgoingEdges="_BybTWP3OEe-kIKnVyfHfxQ _Ac48ZP3REe-kIKnVyfHfxQ" incomingEdges="_syEHCfa-Ee-UXvWWnAe6pw" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:AppPolicy" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.2"/>
       <semanticElements xmi:type="daprdesigner:AppPolicy" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.2"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZ8UAcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1pbwOU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_sKIkUfa-Ee-UXvWWnAe6pw" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/AppPolicy.svg">
@@ -17654,7 +17564,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_DBwNMP3OEe-kIKnVyfHfxQ" name="ap_3" incomingEdges="_HgH19P3OEe-kIKnVyfHfxQ" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:AppPolicy" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.5"/>
       <semanticElements xmi:type="daprdesigner:AppPolicy" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.5"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZ8UwcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1pbw-U-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_DBw0QP3OEe-kIKnVyfHfxQ" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/AppPolicy.svg">
@@ -17722,7 +17632,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_5khcwP3YEe-kIKnVyfHfxQ" name="dcc_4" incomingEdges="_6iHtcP3YEe-kIKnVyfHfxQ" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:DeniedComponentsConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.6"/>
       <semanticElements xmi:type="daprdesigner:DeniedComponentsConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.6"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYHJAcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1jVIeU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_5khcwf3YEe-kIKnVyfHfxQ" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/DeniedComponentsConfiguration.svg">
@@ -17742,7 +17652,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_u2PgEP4jEe-7PPM9PFJDng" name="lc_1" incomingEdges="_xdnK-P4jEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:LoggingConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.7"/>
       <semanticElements xmi:type="daprdesigner:LoggingConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.7"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYuMAcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1j8MeU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_u2QuMP4jEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/LoggingConfiguration.svg">
@@ -17762,7 +17672,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_7syCwP4lEe-7PPM9PFJDng" name="nrc_2" incomingEdges="_9ogImv4lEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:NameResolutionConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.8"/>
       <semanticElements xmi:type="daprdesigner:NameResolutionConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.8"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYuMwcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1kjQeU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_7syp0P4lEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/NameResolutionConfiguration.svg">
@@ -17782,7 +17692,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_XprgkP4oEe-7PPM9PFJDng" name="sac_3" outgoingEdges="_hNmG4P4oEe-7PPM9PFJDng _iUoAWP4oEe-7PPM9PFJDng" incomingEdges="_blGNRP4oEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:SecretsAccessConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.9"/>
       <semanticElements xmi:type="daprdesigner:SecretsAccessConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.9"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYuNgcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1lKUeU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_Xprgkf4oEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/SecretsAccessConfiguration.svg">
@@ -17802,7 +17712,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_evhh4P4oEe-7PPM9PFJDng" name="sal_4" incomingEdges="_hNmG4P4oEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:SecretsAccessList" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.10"/>
       <semanticElements xmi:type="daprdesigner:SecretsAccessList" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.10"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZVRAcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1nmk-U-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_eviI8P4oEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/SecretsAccessList.svg">
@@ -17814,7 +17724,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_fLDAQP4oEe-7PPM9PFJDng" name="sal_5" incomingEdges="_iUoAWP4oEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:SecretsAccessList" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.11"/>
       <semanticElements xmi:type="daprdesigner:SecretsAccessList" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.11"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZVRwcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1oNoOU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_fLDAQf4oEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/SecretsAccessList.svg">
@@ -17842,7 +17752,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_8qXukP40Ee-7PPM9PFJDng" name="mc_6" incomingEdges="_903L0v40Ee-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:MetricsConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.12"/>
       <semanticElements xmi:type="daprdesigner:MetricsConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.12"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYuOQcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1lxYOU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_8qYVoP40Ee-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/MetricsConfiguration.svg">
@@ -17862,7 +17772,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ZKqW4P5DEe-7PPM9PFJDng" name="apiac_7" outgoingEdges="_cZrQsv5DEe-7PPM9PFJDng _dS5XlP5DEe-7PPM9PFJDng _znRfGv5LEe-7PPM9PFJDng" incomingEdges="_aBOyiv5DEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:APIAccessControl" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.13"/>
       <semanticElements xmi:type="daprdesigner:APIAccessControl" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.13"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYuPAcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1lxY-U-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ZKqW4f5DEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/APIAccessControl.svg">
@@ -17882,7 +17792,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_a1PCUP5DEe-7PPM9PFJDng" name="api_8" incomingEdges="_cZrQsv5DEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:API" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.14"/>
       <semanticElements xmi:type="daprdesigner:API" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.14"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZVSgcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1oNo-U-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_a1PpYP5DEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/API.svg">
@@ -17894,7 +17804,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_bNOrkP5DEe-7PPM9PFJDng" name="api_9" incomingEdges="_dS5XlP5DEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:API" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.15"/>
       <semanticElements xmi:type="daprdesigner:API" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.15"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZVTQcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1o0seU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_bNOrkf5DEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/API.svg">
@@ -17906,7 +17816,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_yhkbLP5LEe-7PPM9PFJDng" name="api_10" incomingEdges="_znRfGv5LEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:API" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.16"/>
       <semanticElements xmi:type="daprdesigner:API" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.16"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZVUAcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1o0tOU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_yhkbLf5LEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/API.svg">
@@ -17942,7 +17852,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_rN8nEP5MEe-7PPM9PFJDng" name="mc_10" outgoingEdges="_10mc2P5MEe-7PPM9PFJDng _2fa7Uv5MEe-7PPM9PFJDng" incomingEdges="_zmEvvP5MEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:MiddlewareConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.17"/>
       <semanticElements xmi:type="daprdesigner:MiddlewareConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.17"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVYuQgcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1m_geU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_rN8nEf5MEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/MiddlewareConfiguration.svg">
@@ -17954,7 +17864,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_v2SEIP5MEe-7PPM9PFJDng" name="hh_11" incomingEdges="_2fa7Uv5MEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:HttpHandler" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.18"/>
       <semanticElements xmi:type="daprdesigner:HttpHandler" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.18"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZ8WgcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1qp4OU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_v2SEIf5MEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/HttpHandler.svg">
@@ -17966,7 +17876,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_wWcK4P5MEe-7PPM9PFJDng" name="hh_12" incomingEdges="_10mc2P5MEe-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:HttpHandler" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.19"/>
       <semanticElements xmi:type="daprdesigner:HttpHandler" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.19"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZ8XQcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1qp4-U-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_wWcK4f5MEe-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/HttpHandler.svg">
@@ -18002,7 +17912,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_8dyAMP9JEe-cB_PF8fODvQ" name="tc_1" incomingEdges="_vkLbLP9KEe-cB_PF8fODvQ" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:TracingConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.20"/>
       <semanticElements xmi:type="daprdesigner:TracingConfiguration" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.20"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_aVZVQQcCEfCKuP8N0fulRg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_c1nmkOU-EfCMR-Y2va5oJQ">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppNodeBlocks']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_8dynQP9JEe-cB_PF8fODvQ" labelSize="12" showIcon="false" labelAlignment="RIGHT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/48/TracingConfiguration.svg">
@@ -19953,7 +19863,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_sr6egftaEe-kuc2oXa93ow" name="userActor" tooltipText="Job userActor" outgoingEdges="_I4uEpPzeEe-tRNMXeLQ7QA _6bDG5PztEe-tRNMXeLQ7QA" incomingEdges="_0sPgWfxFEe-KQarRdtOWfQ" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:Actor" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1/@nodes.1/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:Actor" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.1/@nodes.1/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXzxkQfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZwloAWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_sr6egvtaEe-kuc2oXa93ow" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/Actor.svg">
@@ -20037,7 +19947,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccXjU_xCEe-KQarRdtOWfQ" name="orders" tooltipText="App orders" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.1/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.1/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXqAkAfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZqfAAWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccXjVPxCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20049,7 +19959,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccYKYfxCEe-KQarRdtOWfQ" name="cart" tooltipText="App cart" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.2/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.2/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXrOsAfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZrGEQWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccYKYvxCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20061,7 +19971,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccYKZPxCEe-KQarRdtOWfQ" name="app_1" tooltipText="App app_1" outgoingEdges="_w4tRBP55Ee-7PPM9PFJDng" incomingEdges="_ccZ_kPxCEe-KQarRdtOWfQ _MSKeQPxFEe-KQarRdtOWfQ _aa-ryPxIEe-KQarRdtOWfQ _I4uEpPzeEe-tRNMXeLQ7QA _1M785PzlEe-tRNMXeLQ7QA _w4vGXP55Ee-7PPM9PFJDng _oBpZ-QbuEfCKuP8N0fulRg _HgbwtAceEfCf4ZbJETvoXg" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.3/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXsc0AfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZrtIQWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccYKZfxCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20073,7 +19983,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccYKZ_xCEe-KQarRdtOWfQ" name="app_2" tooltipText="App app_2" outgoingEdges="_1M785PzlEe-tRNMXeLQ7QA" incomingEdges="_0sO5VPxFEe-KQarRdtOWfQ _Hgdl4gceEfCf4ZbJETvoXg" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.4/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.4/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXtq8AfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZsUMgWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccYKaPxCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20085,7 +19995,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccYKavxCEe-KQarRdtOWfQ" name="app_3" tooltipText="App app_3" incomingEdges="_0sO5WfxFEe-KQarRdtOWfQ _w4tRBP55Ee-7PPM9PFJDng" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.5/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.5/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXu5EAfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZs7QQWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccYKa_xCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20097,7 +20007,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccYKbfxCEe-KQarRdtOWfQ" name="app_4" tooltipText="App app_4" incomingEdges="_0sPgVPxFEe-KQarRdtOWfQ" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.6/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.6/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXvgIAfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZtiUQWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccYKbvxCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20109,7 +20019,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccYKcPxCEe-KQarRdtOWfQ" name="app_5" tooltipText="App app_5" outgoingEdges="_ccZ_kPxCEe-KQarRdtOWfQ" incomingEdges="_7KRJLPxEEe-KQarRdtOWfQ _w4vtQP55Ee-7PPM9PFJDng _oBpZ9AbuEfCKuP8N0fulRg _HgeM9AceEfCf4ZbJETvoXg" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.7/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.7/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXwuQAfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZuJYQWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccYxcPxCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20121,7 +20031,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ccYxcvxCEe-KQarRdtOWfQ" name="app_6" tooltipText="App app_6" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.8/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:App" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.0/@nodes.8/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hXxVUQfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZuwcQWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ccYxc_xCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/App2.svg">
@@ -20141,7 +20051,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ia7zgvxCEe-KQarRdtOWfQ" name="fulfillment" tooltipText="App fulfillment" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:Workflow" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.0/@nodes.1"/>
       <semanticElements xmi:type="daprdesigner:Workflow" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.0/@nodes.1"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hX1mwAfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZxMsQWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ia7zg_xCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/Workflow.svg">
@@ -20153,7 +20063,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_vAtBNvxCEe-KQarRdtOWfQ" name="returns" tooltipText="App returns" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:Workflow" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.1/@nodes.1"/>
       <semanticElements xmi:type="daprdesigner:Workflow" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.2/@nodes.1/@nodes.1"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hX2N0QfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZxzwgWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_vAtoQPxCEe-KQarRdtOWfQ" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/Workflow.svg">
@@ -20277,7 +20187,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_w4q0wP55Ee-7PPM9PFJDng" name="m_13" tooltipText="Middleware  m_13" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:Middleware" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.0/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:Middleware" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.0/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hX_-0AfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_nIvmIAWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_w4q0wf55Ee-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/Middleware.svg">
@@ -20289,7 +20199,7 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_w4rb0f55Ee-7PPM9PFJDng" name="m_14" tooltipText="Middleware  m_14" width="-1" height="-1" resizeKind="NSEW">
       <target xmi:type="daprdesigner:Middleware" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.1/@nodes.0"/>
       <semanticElements xmi:type="daprdesigner:Middleware" href="Test.daprdesigner#//@buildingblocks.0/@subblocks.7/@nodes.1/@nodes.0"/>
-      <decorations xmi:type="viewpoint:Decoration" uid="_hYAl4AfSEfC9dOclH20otg">
+      <decorations xmi:type="viewpoint:Decoration" uid="_gZ4hcwWqEfKAoc2uScClMA">
         <description xmi:type="description_1:MappingBasedDecoration" href="platform:/resource/io.dapr.daprdesigner.design/description/daprdesigner.odesign#//@ownedViewpoints[name='ArchitectureViewpoint']/@ownedRepresentations[name='AppsAndComponents']/@defaultLayer/@decorationDescriptionsSet/@decorationDescriptions[name='Mappings%20decoration']"/>
       </decorations>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_w4rb0v55Ee-7PPM9PFJDng" labelSize="12" showIcon="false" labelAlignment="LEFT" workspacePath="/io.dapr.daprdesigner.design/icons/svg/64/Middleware.svg">
