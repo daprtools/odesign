@@ -1,0 +1,11 @@
+apiVersion: dapr.io/v1alpha1
+kind: Configuration
+metadata:
+    name: cart
+    namespace: invalid
+spec:
+    accessControl: 
+        defaultAction: deny
+        trustDomain: public
+
+

@@ -13,7 +13,7 @@ import java.io.IOException;
 
 import java.net.URI;
 import java.net.URISyntaxException;
-import java.nio.channels.NetworkChannel;
+//import java.nio.channels.NetworkChannel;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
@@ -62,6 +62,10 @@ public class Services {
 			+ "middleware.http.bearer,middleware.http.ratelimit,middleware.http.opa,"
 			+ "middleware.http.routeralias,middleware.http.routerchecker,"
 			+ "middleware.http.sentinel,middleware.http.uppercase,middleware.http.wasm";
+	
+	static String conversation = "conversation.aws.bedrock,conversation.anthropic,"
+			+ "conversation.deepseek,conversation.huggingface,"
+			+ "conversation.mistral,conversation.openai";
 
 	/**
 	 * See
@@ -154,9 +158,25 @@ public class Services {
 			}
 
 		}
-
 		return ac;
+	}
+	
+	public ArrayList<SpecMetadata> getAllSpecMetadata(EObject self) {
+		ArrayList<SpecMetadata> ac = new ArrayList<SpecMetadata>();
+		Block b = findEnvironmentBlock(self);
 
+		TreeIterator<EObject> iterator = b.eAllContents();
+
+		while (iterator.hasNext()) {
+			EObject eo = iterator.next();
+			if (eo instanceof SpecMetadata) {
+				SpecMetadata c = (SpecMetadata) eo;
+				// System.out.println("Component name :" + c.getName());
+				ac.add(c);
+			}
+
+		}
+		return ac;
 	}
 
 	public ArrayList<PubSub> getAllPubSubs(EObject self) {
@@ -178,7 +198,7 @@ public class Services {
 		return ac;
 
 	}
-	
+
 	public ArrayList<Middleware> getAllMiddleware(EObject self) {
 		ArrayList<Middleware> ac = new ArrayList<Middleware>();
 		Block b = findEnvironmentBlock(self);
@@ -198,7 +218,7 @@ public class Services {
 		return ac;
 
 	}
-	
+
 	public ArrayList<CircuitBreakerPolicy> getAllCircuitBreakers(EObject self) {
 		ArrayList<CircuitBreakerPolicy> ac = new ArrayList<CircuitBreakerPolicy>();
 		Block b = findEnvironmentBlock(self);
@@ -218,7 +238,7 @@ public class Services {
 		return ac;
 
 	}
-	
+
 	public ArrayList<RetryPolicy> getAllRetryPolicies(EObject self) {
 		ArrayList<RetryPolicy> ac = new ArrayList<RetryPolicy>();
 		Block b = findEnvironmentBlock(self);
@@ -238,7 +258,7 @@ public class Services {
 		return ac;
 
 	}
-	
+
 	public ArrayList<ResiliencyTimeout> getAllResiliencyTimeouts(EObject self) {
 		ArrayList<ResiliencyTimeout> ac = new ArrayList<ResiliencyTimeout>();
 		Block b = findEnvironmentBlock(self);
@@ -674,6 +694,8 @@ public class Services {
 			return (List<String>) Arrays.asList(locks.split(","));
 		case "configurationstore":
 			return (List<String>) Arrays.asList(configurationstore.split(","));
+		case "conversation":
+			return (List<String>) Arrays.asList(conversation.split(","));	
 
 		}
 
@@ -696,6 +718,11 @@ public class Services {
 			MetricsConfiguration m = (MetricsConfiguration) self;
 			m.getHttp_pathMatching().add(value);
 		}
+		if(self instanceof App)
+		{
+			App app = (App)self;
+			app.getCommand().add(value);
+		}
 
 		return self;
 
@@ -715,6 +742,11 @@ public class Services {
 		if (self instanceof MetricsConfiguration) {
 			MetricsConfiguration m = (MetricsConfiguration) self;
 			m.getHttp_pathMatching().removeAll((ArrayList) value);
+		}
+		if(self instanceof App)
+		{
+			App app = (App)self;
+			app.getCommand().removeAll((ArrayList)value);
 		}
 
 		return self;
