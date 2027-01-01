@@ -1,16 +1,20 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: %pluginName
+Bundle-Name: DaprDesigner
 Bundle-SymbolicName: io.dapr.daprdesigner.design;singleton:=true
 Bundle-Version: 1.0.0.qualifier
+Export-Package: io.dapr.daprdesigner.design
 Bundle-Activator: io.dapr.daprdesigner.design.Activator
 Bundle-Localization: plugin
-Require-Bundle: org.eclipse.ui,
+Require-Bundle: org.eclipse.ui;visibility:=reexport,
  org.eclipse.core.runtime,
  org.eclipse.core.resources,
  org.eclipse.sirius,
- org.eclipse.sirius.common.acceleo.aql
+ org.eclipse.sirius.common.acceleo.aql,
+ daprdesigner;bundle-version="0.1.0",
+ daprdesigner.edit;bundle-version="1.0.0",
+ daprdesigner.editor;bundle-version="1.0.0"
 Bundle-ActivationPolicy: lazy
-Bundle-RequiredExecutionEnvironment: JavaSE-17
-Bundle-Vendor: %providerName
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-Vendor: io.github.daprtools
 Automatic-Module-Name: io.dapr.daprdesigner.design
